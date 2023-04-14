@@ -786,7 +786,7 @@ static void removeEscapedCharacterSetInAttributedString(NSMutableAttributedStrin
 
 #pragma mark -
 
-NS_INLINE NSRange emptyRange()
+NS_INLINE NSRange emptyRange(void)
 {
 	return NSMakeRange(NSNotFound, 0);
 }
