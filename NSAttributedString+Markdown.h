@@ -45,11 +45,6 @@ NS_ASSUME_NONNULL_BEGIN
 
 @end
 
-extern NSString *const UTTypeMarkdown;
-// NOTE: The definition above can be used to determine if text on the clipboard contains Markdown:
-//
-// if ([UIPasteboard.generalPasteboard containsPasteboardTypes:@[ UTTypeMarkdown, (NSString *)kUTTypeText ]]) { ... }
-
 
 typedef NSString * MarkdownStyleKey NS_EXTENSIBLE_STRING_ENUM;
 

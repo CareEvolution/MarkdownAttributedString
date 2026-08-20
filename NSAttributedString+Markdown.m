@@ -118,8 +118,6 @@ NSString *const literalExclamationPoint = @"!";
 
 @end
 
-NSString *const UTTypeMarkdown = @"net.daringfireball.markdown";
-
 MarkdownStyleKey MarkdownStyleEmphasisSingle = @"MarkdownStyleEmphasisSingle";
 MarkdownStyleKey MarkdownStyleEmphasisDouble = @"MarkdownStyleEmphasisDouble";
 MarkdownStyleKey MarkdownStyleEmphasisBoth = @"MarkdownStyleEmphasisBoth";
